@@ -402,6 +402,18 @@ export const shows: Show[] = [
     address: '2075 Glenn Hwy, Palmer, AK 99645',
   },
   {
+    id: 'snowwiesn-2027',
+    event: 'SnowWiesn Oktoberfest',
+    venue: 'Snowbasin',
+    city: 'Huntsville',
+    state: 'Utah',
+    date: '2027-09-25',
+    time: '4:00pm – 6:00pm',
+    upcoming: true,
+    href: 'https://www.snowbasin.com/events/detail/snowwiesn',
+    address: '3925 E Snowbasin Rd, Huntsville, UT 84317',
+  },
+  {
     id: 'wasatch-2026',
     event: 'Wasatch Music Festival',
     venue: 'Richard Erickson Ranch',
