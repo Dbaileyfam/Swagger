@@ -402,6 +402,18 @@ export const shows: Show[] = [
     address: '2075 Glenn Hwy, Palmer, AK 99645',
   },
   {
+    id: 'park-silly-2027',
+    event: 'Park Silly Sunday Market',
+    venue: 'Historic Main Street',
+    city: 'Park City',
+    state: 'Utah',
+    date: '2027-08-29',
+    time: '3:00pm – 4:45pm',
+    upcoming: true,
+    href: 'https://parksillysundaymarket.com/',
+    address: '9th and Main St, Park City, UT 84060',
+  },
+  {
     id: 'snowwiesn-2027',
     event: 'SnowWiesn Oktoberfest',
     venue: 'Snowbasin',
