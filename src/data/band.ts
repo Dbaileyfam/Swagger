@@ -1042,7 +1042,7 @@ export const livePhotos: MediaItem[] = [
   },
 ]
 
-const epkLeadPhotoIds = ['live-05', 'live-08', 'live-15', 'live-01']
+const epkLeadPhotoIds = ['live-05', 'live-15', 'live-01']
 
 export const epkLeadPhotos = epkLeadPhotoIds.flatMap((id) =>
   livePhotos.filter((photo) => photo.id === id),
