@@ -57,8 +57,8 @@ function EpkVideo({ item }: { item: MediaItem }) {
   )
 }
 
-const visibleEpkPhotos = epkPhotos.filter(
-  (photo) => photo.face || epkKeptPressIds.has(photo.id),
+const visibleEpkPhotos = epkPhotos.filter((photo) =>
+  epkKeptPressIds.has(photo.id),
 )
 
 const EPK_VIDEO_IDS = [
@@ -159,53 +159,25 @@ export function Epk() {
             </p>
 
             <p className="section-label" style={{ marginTop: '2rem' }}>
-              Lineup
-            </p>
-            <div className="photo-grid photo-grid--members">
-              {visibleEpkPhotos
-                .map((photo, index) => ({ photo, index }))
-                .filter(({ photo }) => photo.face)
-                .map(({ photo, index }) => (
-                  <figure className="photo-tile photo-tile--member" key={photo.id}>
-                    <button
-                      type="button"
-                      className="photo-tile__open"
-                      onClick={() => setLightboxIndex(index)}
-                      aria-label={`Enlarge ${photo.title}`}
-                    >
-                      <img
-                        src={assetUrl(photo.image!)}
-                        alt={photo.title}
-                        loading="lazy"
-                      />
-                    </button>
-                  </figure>
-                ))}
-            </div>
-
-            <p className="section-label" style={{ marginTop: '2rem' }}>
               Press Photos
             </p>
             <div className="photo-grid">
-              {visibleEpkPhotos
-                .map((photo, index) => ({ photo, index }))
-                .filter(({ photo }) => !photo.face)
-                .map(({ photo, index }) => (
-                  <figure className="photo-tile photo-tile--zoom" key={photo.id}>
-                    <button
-                      type="button"
-                      className="photo-tile__open"
-                      onClick={() => setLightboxIndex(index)}
-                      aria-label={`Enlarge ${photo.title}`}
-                    >
-                      <img
-                        src={assetUrl(photo.image!)}
-                        alt={photo.title}
-                        loading="lazy"
-                      />
-                    </button>
-                  </figure>
-                ))}
+              {visibleEpkPhotos.map((photo, index) => (
+                <figure className="photo-tile photo-tile--zoom" key={photo.id}>
+                  <button
+                    type="button"
+                    className="photo-tile__open"
+                    onClick={() => setLightboxIndex(index)}
+                    aria-label={`Enlarge ${photo.title}`}
+                  >
+                    <img
+                      src={assetUrl(photo.image!)}
+                      alt={photo.title}
+                      loading="lazy"
+                    />
+                  </button>
+                </figure>
+              ))}
             </div>
 
             <p className="section-label" style={{ marginTop: '2rem' }}>
@@ -384,18 +356,6 @@ export function Epk() {
           </div>
 
           <div className="epk-grid">
-            <div className="epk-block">
-              <h3>Lineup</h3>
-              <ul>
-                {band.members.map((m) => (
-                  <li key={m.name}>
-                    <strong>{m.name}</strong>
-                    {m.role}
-                  </li>
-                ))}
-              </ul>
-            </div>
-
             <div className="epk-block">
               <h3>Discography</h3>
               <ul>
