@@ -505,6 +505,7 @@ export const epkPhotos: MediaItem[] = [
     description: 'Official press photo',
     image: 'epk/kilt-brick-group.jpg',
     featured: true,
+    epkOnly: true,
   },
   {
     id: 'epk-kilt-brick-lineup',
@@ -512,14 +513,6 @@ export const epkPhotos: MediaItem[] = [
     title: 'Kilts — Brick Lineup',
     description: 'Official press photo',
     image: 'epk/kilt-brick-lineup.jpg',
-    featured: true,
-  },
-  {
-    id: 'epk-kilt-marquee',
-    type: 'photo',
-    title: 'Kilts — Marquee',
-    description: 'Official press photo',
-    image: 'epk/kilt-marquee.jpg',
     featured: true,
   },
   {
