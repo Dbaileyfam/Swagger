@@ -538,7 +538,6 @@ export const epkPhotos: MediaItem[] = [
     description: 'Official press photo',
     image: 'epk/band-portrait-barn.jpg',
     featured: true,
-    epkOnly: true,
   },
   {
     id: 'epk-kilt-walk-logo',
@@ -1043,12 +1042,7 @@ export const livePhotos: MediaItem[] = [
   },
 ]
 
-const mediaLeadPhotoIds = ['live-05', 'live-08']
-const epkLeadPhotoIds = ['live-05', 'live-08', 'live-01']
-
-export const mediaLeadPhotos = mediaLeadPhotoIds.flatMap((id) =>
-  livePhotos.filter((photo) => photo.id === id),
-)
+const epkLeadPhotoIds = ['live-05', 'live-08', 'live-15', 'live-01']
 
 export const epkLeadPhotos = epkLeadPhotoIds.flatMap((id) =>
   livePhotos.filter((photo) => photo.id === id),
@@ -1056,9 +1050,8 @@ export const epkLeadPhotos = epkLeadPhotoIds.flatMap((id) =>
 
 /** Videos from https://www.youtube.com/@SwaggerTheBand */
 export const mediaItems: MediaItem[] = [
-  ...mediaLeadPhotos,
   ...epkPhotos.filter((photo) => !photo.epkOnly),
-  ...livePhotos.filter((photo) => !mediaLeadPhotoIds.includes(photo.id)),
+  ...livePhotos,
   {
     id: '4Wi3yPjNMbc',
     type: 'video',
