@@ -500,6 +500,13 @@ export const epkKeptPressIds = new Set([
 /** Press photos from https://swaggertheband.com/epk-files/ */
 export const epkPhotos: MediaItem[] = [
   {
+    id: 'epk-smiling',
+    type: 'photo',
+    title: 'Band Portrait — Six Piece',
+    description: 'Official press photo',
+    image: 'epk/band-portrait-smiling.jpg',
+  },
+  {
     id: 'epk-kilt-brick-group',
     type: 'photo',
     title: 'Kilts — Brick Wall',
@@ -613,13 +620,6 @@ export const epkPhotos: MediaItem[] = [
     title: 'Band Portrait — Six Piece Casual',
     description: 'Official press photo',
     image: 'epk/band-portrait-casual-six.jpg',
-  },
-  {
-    id: 'epk-smiling',
-    type: 'photo',
-    title: 'Band Portrait — Six Piece',
-    description: 'Official press photo',
-    image: 'epk/band-portrait-smiling.jpg',
   },
   {
     id: 'epk-walk',
