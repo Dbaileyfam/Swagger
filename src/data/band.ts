@@ -698,13 +698,6 @@ export const epkPhotos: MediaItem[] = [
     image: 'epk/band-portrait-slainte.jpg',
   },
   {
-    id: 'epk-slainte-toast',
-    type: 'photo',
-    title: "Sláinte — Toast",
-    description: 'Official press photo',
-    image: 'epk/band-portrait-slainte-toast.jpg',
-  },
-  {
     id: 'epk-fireplace',
     type: 'photo',
     title: 'Band Portrait — Fireplace',
