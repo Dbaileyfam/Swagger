@@ -540,20 +540,6 @@ export const epkPhotos: MediaItem[] = [
     featured: true,
   },
   {
-    id: 'epk-kilt-stone',
-    type: 'photo',
-    title: 'Kilts — Stone Wall',
-    description: 'Official press photo',
-    image: 'epk/kilt-stone.jpg',
-  },
-  {
-    id: 'epk-kilt-meadow',
-    type: 'photo',
-    title: 'Kilts — Meadow',
-    description: 'Official press photo',
-    image: 'epk/kilt-meadow.jpg',
-  },
-  {
     id: 'epk-kilt-mountain',
     type: 'photo',
     title: 'Kilts — Mountain',
