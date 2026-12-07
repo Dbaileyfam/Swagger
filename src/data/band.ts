@@ -494,6 +494,7 @@ export const epkKeptPressIds = new Set([
   'epk-folk-jam-logo',
   'epk-kilt-mountain',
   'epk-walking-logo',
+  'epk-smiling',
 ])
 
 /** Press photos from https://swaggertheband.com/epk-files/ */
