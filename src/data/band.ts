@@ -1043,10 +1043,17 @@ export const livePhotos: MediaItem[] = [
   },
 ]
 
+const mediaLeadPhotoIds = ['live-05', 'live-08']
+
+export const mediaLeadPhotos = mediaLeadPhotoIds.flatMap((id) =>
+  livePhotos.filter((photo) => photo.id === id),
+)
+
 /** Videos from https://www.youtube.com/@SwaggerTheBand */
 export const mediaItems: MediaItem[] = [
+  ...mediaLeadPhotos,
   ...epkPhotos.filter((photo) => !photo.epkOnly),
-  ...livePhotos,
+  ...livePhotos.filter((photo) => !mediaLeadPhotoIds.includes(photo.id)),
   {
     id: '4Wi3yPjNMbc',
     type: 'video',

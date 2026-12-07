@@ -9,6 +9,7 @@ import {
   epkLogos,
   epkPhotos,
   mediaItems,
+  mediaLeadPhotos,
   stagePlots,
 } from '../data/band'
 import type { MediaItem } from '../data/band'
@@ -57,9 +58,10 @@ function EpkVideo({ item }: { item: MediaItem }) {
   )
 }
 
-const visibleEpkPhotos = epkPhotos.filter((photo) =>
-  epkKeptPressIds.has(photo.id),
-)
+const visibleEpkPhotos = [
+  ...mediaLeadPhotos,
+  ...epkPhotos.filter((photo) => epkKeptPressIds.has(photo.id)),
+]
 
 const EPK_VIDEO_IDS = [
   '4Wi3yPjNMbc', // Morrison's Jig — Live
