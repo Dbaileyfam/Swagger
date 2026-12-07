@@ -530,6 +530,7 @@ export const epkPhotos: MediaItem[] = [
     description: 'Official press photo',
     image: 'epk/band-portrait-barn.jpg',
     featured: true,
+    epkOnly: true,
   },
   {
     id: 'epk-kilt-walk-logo',
@@ -583,13 +584,6 @@ export const epkPhotos: MediaItem[] = [
     title: 'Band Portrait — Offset',
     description: 'Official press photo',
     image: 'epk/band-portrait-offset.jpg',
-  },
-  {
-    id: 'epk-relaxing',
-    type: 'photo',
-    title: 'Band Portrait — Park Chairs',
-    description: 'Official press photo',
-    image: 'epk/band-portrait-relaxing.jpg',
   },
   {
     id: 'epk-folk-jam',
