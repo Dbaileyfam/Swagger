@@ -677,13 +677,6 @@ export const epkPhotos: MediaItem[] = [
     image: 'epk/band-portrait-smiling.jpg',
   },
   {
-    id: 'epk-brewery',
-    type: 'photo',
-    title: 'Band Portrait — Heber Valley Brewing',
-    description: 'Official press photo',
-    image: 'epk/band-portrait-brewery.jpg',
-  },
-  {
     id: 'epk-walk',
     type: 'photo',
     title: 'Band Portrait — Heber Walk',
@@ -696,13 +689,6 @@ export const epkPhotos: MediaItem[] = [
     title: 'Band Portrait — Main Street',
     description: 'Official press photo',
     image: 'epk/band-portrait-walking.jpg',
-  },
-  {
-    id: 'epk-seven',
-    type: 'photo',
-    title: 'Band Portrait — Seven Piece',
-    description: 'Official press photo',
-    image: 'epk/band-portrait-seven.jpg',
   },
   {
     id: 'epk-slainte',
