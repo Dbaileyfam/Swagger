@@ -8,8 +8,8 @@ import {
   epkKeptPressIds,
   epkLogos,
   epkPhotos,
+  epkLeadPhotos,
   mediaItems,
-  mediaLeadPhotos,
   stagePlots,
 } from '../data/band'
 import type { MediaItem } from '../data/band'
@@ -59,7 +59,7 @@ function EpkVideo({ item }: { item: MediaItem }) {
 }
 
 const visibleEpkPhotos = [
-  ...mediaLeadPhotos,
+  ...epkLeadPhotos,
   ...epkPhotos.filter((photo) => epkKeptPressIds.has(photo.id)),
 ]
 
