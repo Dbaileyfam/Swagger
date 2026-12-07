@@ -540,14 +540,6 @@ export const epkPhotos: MediaItem[] = [
     featured: true,
   },
   {
-    id: 'epk-kilt-walk-4',
-    type: 'photo',
-    title: 'Kilts — Meadow Walk',
-    description: 'Official press photo',
-    image: 'epk/kilt-walk-4.jpg',
-    featured: true,
-  },
-  {
     id: 'epk-kilt-stone',
     type: 'photo',
     title: 'Kilts — Stone Wall',
@@ -567,27 +559,6 @@ export const epkPhotos: MediaItem[] = [
     title: 'Kilts — Mountain',
     description: 'Official press photo',
     image: 'epk/kilt-mountain.jpg',
-  },
-  {
-    id: 'epk-kilt-walk-1',
-    type: 'photo',
-    title: 'Kilts — Walk',
-    description: 'Official press photo',
-    image: 'epk/kilt-walk-1.jpg',
-  },
-  {
-    id: 'epk-kilt-walk-2',
-    type: 'photo',
-    title: 'Kilts — Stride',
-    description: 'Official press photo',
-    image: 'epk/kilt-walk-2.jpg',
-  },
-  {
-    id: 'epk-kilt-walk-3',
-    type: 'photo',
-    title: 'Kilts — On the Move',
-    description: 'Official press photo',
-    image: 'epk/kilt-walk-3.jpg',
   },
   {
     id: 'epk-folk-jam-logo',
